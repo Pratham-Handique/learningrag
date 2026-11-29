@@ -1,0 +1,5 @@
+Python Programming Introduction
+
+Python is a high-level, interpreted programming language known for its readability and simplicity.
+It is widely used in web development, data science, artificial intelligence, and automation.
+Key features include dynamic typing, automatic memory management, and a rich ecosystem of libraries.

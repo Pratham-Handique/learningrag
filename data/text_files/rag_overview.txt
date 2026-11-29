@@ -1,0 +1,9 @@
+Retrieval-Augmented Generation (RAG)
+
+RAG is a technique that enhances Large Language Models (LLMs) by retrieving relevant external documents
+before generating a response. The typical pipeline includes:
+1. Document Loading
+2. Text Splitting (Chunking)
+3. Creating Embeddings
+4. Storing in a Vector Database
+5. Retrieving relevant chunks and passing them to an LLM
